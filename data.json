@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "HR1Vietnam CV & CRM Automation Executive Dashboard",
-    "last_updated": "2026-11-29 11:57:33",
+    "last_updated": "2026-11-29 11:57:36",
     "today_date": "2026-11-29",
     "timezone": "Asia/Ho_Chi_Minh (VN Time)",
     "is_working_hours": false
@@ -84,12 +84,12 @@
     "backlog_target": 29123,
     "backlog_remaining": 0,
     "backlog_completion_percentage": 100.0,
-    "crm_pool_audited": 103377,
-    "admin_pre_inputted": 69399,
+    "crm_pool_audited": 105383,
+    "admin_pre_inputted": 70624,
     "ai_total_processed": 29866,
-    "total_standardized": 99265,
+    "total_standardized": 100490,
     "total_crm_candidates": 106220,
-    "standardized_percentage": 93.45
+    "standardized_percentage": 94.61
   },
   "ai_usage": {
     "status": "Paid 2 (Prepay Active)",
@@ -217,7 +217,7 @@
     "remaining": 0,
     "errors": 596,
     "completion_percentage": 100.0,
-    "crm_pool_audited": 103377,
+    "crm_pool_audited": 105383,
     "recent_enriched": [
       {
         "candidate_id": "95867",
@@ -3447,6 +3447,50 @@
       "grand_total": 8
     }
   ],
+  "data_hygiene": {
+    "unique_audited_profiles": 80592,
+    "total_audit_scans": 81322,
+    "cleaned_profiles": 14364,
+    "exps_purged": 90,
+    "edus_purged": 33622,
+    "self_assess_cleared": 299,
+    "total_records_purged": 34011,
+    "ai_cost_vnd": 0,
+    "waves": [
+      {
+        "wave": "Group A (2023-2026)",
+        "cleaned_profiles": 2852,
+        "exps_purged": 31,
+        "edus_purged": 5515,
+        "self_assess_cleared": 111,
+        "total_purged": 5657
+      },
+      {
+        "wave": "Recent Admin (2023-2026)",
+        "cleaned_profiles": 2233,
+        "exps_purged": 22,
+        "edus_purged": 4562,
+        "self_assess_cleared": 173,
+        "total_purged": 4757
+      },
+      {
+        "wave": "Đợt 1 (2025-2026)",
+        "cleaned_profiles": 52,
+        "exps_purged": 3,
+        "edus_purged": 78,
+        "self_assess_cleared": 8,
+        "total_purged": 89
+      },
+      {
+        "wave": "Chặng 3A+3B (2015-2022)",
+        "cleaned_profiles": 9227,
+        "exps_purged": 34,
+        "edus_purged": 23467,
+        "self_assess_cleared": 7,
+        "total_purged": 23508
+      }
+    ]
+  },
   "timeline": [
     {
       "phase": "Giai đoạn 1: Nền Tảng & Đồng Bộ Web Form CRM",
@@ -3478,10 +3522,18 @@
       "status": "completed",
       "badge": "Hoàn thành 100%",
       "description": "Quét rà soát toàn diện 100% kho dữ liệu lịch sử CRM (2013 – 2026); dùng AI bóc tách và làm giàu thành công toàn bộ 21,085 hồ sơ Backlog thiếu thông tin; làm sạch các bản ghi lỗi/ảo và ra mắt Module 3: Báo Cáo Chiến Lược BOD (#bod).",
-      "metrics": "Hoàn tất 100% Backlog (29,123 hồ sơ AI + 69,399 hồ sơ Admin = 99,265/106,220 hồ sơ hoàn chỉnh)."
+      "metrics": "Hoàn tất 100% Backlog (29,123 hồ sơ AI + 70,624 hồ sơ Admin = 100,490/106,220 hồ sơ hoàn chỉnh)."
     },
     {
-      "phase": "Giai đoạn 5: Chế Độ Ưu Tiên 100% Luồng Real-Time & Vận Hành Liên Tục",
+      "phase": "Giai đoạn 5: Tổng Rà Soát Sâu (Deep Audit) & Dọn Sạch Rác Toàn CRM — 0đ Token",
+      "date_range": "24/11/2026 - 29/11/2026",
+      "status": "completed",
+      "badge": "Hoàn thành 100%",
+      "description": "Thực hiện Deep Audit 0đ token trên 80,592 hồ sơ duy nhất (81,322 lượt đối soát từ 2015–2026); phục hồi Đợt 2 (246 PDF & 53 ca lỗi), bổ sung Strict Append-Only Đợt 1 (692 hồ sơ, 0 ghi đè dữ liệu cũ), và dọn sạch 14,364 hồ sơ dính rác placeholder.",
+      "metrics": "Đã rà soát sâu 80,592 hồ sơ & gỡ bỏ 34,011 bản ghi rác (90 KN, 33,622 HV, 299 mô tả ảo) với chi phí 0đ AI."
+    },
+    {
+      "phase": "Giai đoạn 6: Chế Độ Ưu Tiên 100% Luồng Real-Time & Vận Hành Liên Tục",
       "date_range": "15/11/2026 - Từ nay về sau",
       "status": "in_progress",
       "badge": "Đang vận hành (Real-Time 100%)",
@@ -3497,7 +3549,7 @@
     "backlog_status": "HOÀN TẤT 100% (STANDBY)",
     "crm_online": true,
     "crm_error": "",
-    "last_heartbeat_seconds_ago": 10.1,
+    "last_heartbeat_seconds_ago": 1.7,
     "supervisor_running": true,
     "supervisor_healthy": true,
     "api_tier": "Google Gemini Paid 2 (Prepay Active)",
