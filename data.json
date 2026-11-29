@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "HR1Vietnam CV & CRM Automation Executive Dashboard",
-    "last_updated": "2026-11-29 23:19:05",
+    "last_updated": "2026-11-29 23:20:24",
     "today_date": "2026-11-29",
     "timezone": "Asia/Ho_Chi_Minh (VN Time)",
     "is_working_hours": false
@@ -181,23 +181,23 @@
     "cycles": [
       {
         "name": "Chu trình 1: Trích xuất & Chuẩn hóa CV",
-        "model": "gemini-flash-lite-latest",
-        "avg_tokens": "~5,270 tokens / CV",
-        "avg_cost": "~₫16.5 / CV",
-        "share_pct": 9
+        "model": "gemini-3.1-flash-lite ($0.25/$1.50)",
+        "avg_tokens": "~8,500 in / ~2,200 out",
+        "avg_cost": "~₫150 / CV (+VAT)",
+        "share_pct": 85
       },
       {
         "name": "Chu trình 2: Google Search Grounding Doanh Nghiệp",
         "model": "gemini-2.5-flash (Grounding $35/1k)",
         "avg_tokens": "~860 tokens / CV",
-        "avg_cost": "~₫154 / CV",
-        "share_pct": 90
+        "avg_cost": "~₫980 / query mới",
+        "share_pct": 14
       },
       {
         "name": "Chu trình 3: Nhận diện Giới tính từ Avatar Vision",
-        "model": "gemini-flash-lite-latest (Vision)",
+        "model": "gemini-3.1-flash-lite (Vision)",
         "avg_tokens": "~258 tokens / CV",
-        "avg_cost": "~₫0.8 / CV",
+        "avg_cost": "~₫2 / CV",
         "share_pct": 1
       }
     ]
@@ -3608,7 +3608,7 @@
     "backlog_status": "HOÀN TẤT 100% (STANDBY)",
     "crm_online": true,
     "crm_error": "",
-    "last_heartbeat_seconds_ago": 17.2,
+    "last_heartbeat_seconds_ago": 4.2,
     "supervisor_running": true,
     "supervisor_healthy": true,
     "api_tier": "Google Gemini Paid 2 (Prepay Active)",
