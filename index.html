@@ -225,6 +225,22 @@
         </div>
 
       </div>
+
+      <!-- HÀNG 3: DẢI TỔNG HỢP DEEP AUDIT & DỌN RÁC 0Đ TOKEN -->
+      <div class="mt-3.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-teal-50/80 via-emerald-50/50 to-slate-50 border border-teal-200/80 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-slate-700">
+          <span class="inline-flex items-center space-x-1.5 font-bold text-teal-800">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-teal-600"></i>
+            <span>Tổng Rà Soát Sâu & Dọn Rác Toàn CRM:</span>
+          </span>
+          <span>Deep Audit: <strong id="hygiene-audited" class="text-slate-900">--</strong> hồ sơ</span>
+          <span>• Đã dọn rác: <strong id="hygiene-cleaned" class="text-emerald-700">--</strong> hồ sơ</span>
+          <span>• Bản ghi rác đã gỡ: <strong id="hygiene-purged" class="text-teal-700">--</strong> <span id="hygiene-breakdown" class="text-slate-500 text-[11px]"></span></span>
+        </div>
+        <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-teal-600/10 text-teal-700 border border-teal-600/20 whitespace-nowrap">
+          0đ AI Token • Bảo toàn 100% dữ liệu thật
+        </span>
+      </div>
     </div>
 
     <!-- TODAY'S OPERATIONS & PERFORMANCE VISUAL PANEL -->
@@ -1772,6 +1788,19 @@
           const pct = data.totals.standardized_percentage ?? 6.47;
           stdSub.innerText = `${adm} Admin + ${ai} AI (${pct}%)`;
         }
+      }
+
+      // 2.1 Zero-Token Deep Audit & Dummy Hygiene Strip
+      if (data.data_hygiene) {
+        const h = data.data_hygiene;
+        const hAud = document.getElementById('hygiene-audited');
+        const hCln = document.getElementById('hygiene-cleaned');
+        const hPrg = document.getElementById('hygiene-purged');
+        const hBrk = document.getElementById('hygiene-breakdown');
+        if (hAud) hAud.innerText = Number(h.unique_audited_profiles || 0).toLocaleString();
+        if (hCln) hCln.innerText = Number(h.cleaned_profiles || 0).toLocaleString();
+        if (hPrg) hPrg.innerText = Number(h.total_records_purged || 0).toLocaleString();
+        if (hBrk) hBrk.innerText = `(${Number(h.exps_purged || 0).toLocaleString()} KN • ${Number(h.edus_purged || 0).toLocaleString()} HV • ${Number(h.self_assess_cleared || 0).toLocaleString()} mô tả ảo)`;
       }
 
       // 2.2 AI Usage & Cost Metrics
