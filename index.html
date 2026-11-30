@@ -1141,7 +1141,7 @@
             </div>
             <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">Toàn Cảnh Dữ Liệu Ứng Viên & Phân Tích Nhân Tài HR1Vietnam</h2>
             <p class="text-xs text-slate-700 mt-1.5 max-w-4xl leading-relaxed">
-              Báo cáo tổng hợp toàn diện kho dữ liệu <strong>105,951 hồ sơ ứng viên CRM (2016 – 2026)</strong>, kết hợp phân tích cấu trúc sâu trên <strong>21,778 hồ sơ chuẩn hóa bởi AI</strong> và <strong>Mô hình Quy đổi Thâm niên & Cấp bậc Thực tế 2026 (+Độ trễ thời gian CV Δt)</strong>.
+              Báo cáo tổng hợp toàn diện kho dữ liệu <strong id="bod-hero-crm-total">-- hồ sơ ứng viên CRM (2016 – 2026)</strong>, kết hợp phân tích cấu trúc sâu trên <strong id="bod-hero-ai-total">-- hồ sơ chuẩn hóa bởi AI</strong> và <strong>Mô hình Quy đổi Thâm niên & Cấp bậc Thực tế 2026 (+Độ trễ thời gian CV Δt)</strong>.
             </p>
           </div>
           <div class="flex flex-wrap items-center gap-2.5 self-start lg:self-center">
@@ -1450,9 +1450,9 @@
                 <i data-lucide="trending-up" class="w-4 h-4 text-indigo-600"></i>
                 <span>4. Lịch Sử Tích Lũy & Chuẩn Hóa Toàn Kho CRM 11 Năm (2016 – 2026)</span>
               </h3>
-              <p class="text-xs text-slate-500 mt-0.5">Toàn cảnh 105,951 hồ sơ theo năm đăng ký CRM: Admin nhập lịch sử vs. AI làm giàu & cứu sống dữ liệu</p>
+              <p class="text-xs text-slate-500 mt-0.5">Toàn cảnh <span id="bod-chart4-crm-total">--</span> hồ sơ theo năm đăng ký CRM: Admin nhập lịch sử vs. AI làm giàu & cứu sống dữ liệu</p>
             </div>
-            <span class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-indigo-500/10 text-indigo-700 border border-indigo-500/20 self-start">Toàn Kho 105.9K</span>
+            <span id="bod-chart4-crm-badge" class="px-2.5 py-1 rounded-lg text-[10px] font-bold bg-indigo-500/10 text-indigo-700 border border-indigo-500/20 self-start">Toàn Kho --</span>
           </div>
 
           <div class="h-80 relative">
@@ -1462,7 +1462,7 @@
           <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 flex items-start space-x-2.5">
             <i data-lucide="lightbulb" class="w-4 h-4 text-amber-600 flex-shrink-0 mt-0.5"></i>
             <span>
-              <strong>Điểm nhấn Báo cáo BOD:</strong> Giai đoạn <strong>2020 – 2022</strong> có hơn <strong>16,800 hồ sơ bị bỏ trống kinh nghiệm hoặc điền ký tự nháp ('a', '.')</strong> đã được AI phục hồi 100%. Sau 4–6 năm, nhóm ứng viên này hiện đã đạt độ chín <strong>10–15 năm kinh nghiệm (Manager / Director)</strong>.
+              <strong>Điểm nhấn Báo cáo BOD:</strong> Giai đoạn <strong>2020 – 2022</strong> cùng toàn kho lịch sử có hơn <strong>31,600 hồ sơ Backlog</strong> bị bỏ trống kinh nghiệm, thiếu mốc thời gian hoặc điền ký tự nháp ('a', '.') đã được AI phục hồi & làm giàu. Sau 4–6 năm, nhóm ứng viên này hiện đã đạt độ chín <strong>10–15 năm kinh nghiệm (Manager / Director)</strong>.
             </span>
           </div>
         </div>
@@ -1761,7 +1761,8 @@
         
         const gRtSub = document.getElementById('grand-realtime-sub');
         if (gRtSub && data.totals.all_time_created !== undefined) {
-          gRtSub.innerText = `${data.totals.all_time_created} mới • ${data.totals.all_time_updated} update`;
+          const otherRt = data.totals.all_time_other ?? Math.max(0, (data.totals.all_time_realtime || 0) - (data.totals.all_time_created || 0) - (data.totals.all_time_updated || 0));
+          gRtSub.innerText = `${data.totals.all_time_created} mới • ${data.totals.all_time_updated} update${otherRt > 0 ? ` • ${otherRt} giữ/bỏ qua` : ''}`;
         }
 
         const gBl = document.getElementById('grand-backlog');
@@ -3084,6 +3085,10 @@
 
       setTxt('bod-kpi-crm-total', Number(totalCrm).toLocaleString());
       setTxt('bod-kpi-crm-sub', `${Number(m.contact_only_pool || 4936).toLocaleString()} Contact-only • 100% Đã rà soát`);
+      setTxt('bod-hero-crm-total', `${Number(totalCrm).toLocaleString()} hồ sơ ứng viên CRM (2016 – 2026)`);
+      setTxt('bod-hero-ai-total', `${Number(aiProc).toLocaleString()} hồ sơ chuẩn hóa bởi AI`);
+      setTxt('bod-chart4-crm-total', Number(totalCrm).toLocaleString());
+      setTxt('bod-chart4-crm-badge', `Toàn Kho ${(Number(totalCrm) / 1000).toFixed(1)}K`);
 
       setTxt('bod-kpi-std-total', Number(totalStd).toLocaleString());
       setTxt('bod-kpi-std-sub', `${Number(adminPre).toLocaleString()} Admin • ${Number(aiProc).toLocaleString()} AI (${stdPct}%)`);
