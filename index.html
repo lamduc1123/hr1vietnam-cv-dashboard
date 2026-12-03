@@ -39,6 +39,14 @@
     }
   </script>
   <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: clip;
+    }
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
       background-color: #f1f5f9;
@@ -48,6 +56,35 @@
       background: #ffffff;
       border: 1px solid #e2e8f0;
       box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
+      max-width: 100%;
+    }
+    /* Prevent any grid/flex child or chart canvas from forcing horizontal page overflow on mobile */
+    main, header, footer, section, .grid > *, .flex > * {
+      min-width: 0;
+    }
+    .overflow-x-auto {
+      max-width: 100%;
+      -webkit-overflow-scrolling: touch;
+    }
+    canvas {
+      max-width: 100% !important;
+    }
+    @media (max-width: 640px) {
+      .glass-card {
+        border-radius: 1rem;
+      }
+      #view-module-cv .glass-card.p-6,
+      #view-module-job .glass-card.p-6,
+      #view-module-bod .glass-card.p-6 {
+        padding: 1rem !important;
+      }
+      #content-ai_analytics.p-6,
+      #content-timeline.p-6 {
+        padding: 1rem !important;
+      }
+      .mobile-wrap-text {
+        white-space: normal !important;
+      }
     }
     .pulse-ring {
       box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6);
@@ -73,47 +110,47 @@
 <body class="bg-slate-100/80 text-slate-900 min-h-screen antialiased flex flex-col selection:bg-blue-600 selection:text-white">
 
   <!-- TOP EXECUTIVE NAVBAR (LIGHT MODE, FULL-WIDTH CLEAN FLEX LAYOUT) -->
-  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200/90 sticky top-0 z-50 shadow-sm">
-    <div class="w-full max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-wrap xl:flex-nowrap items-center justify-between gap-3 py-3">
+  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200/90 sticky top-0 z-50 shadow-sm w-full">
+    <div class="w-full max-w-[1920px] mx-auto px-3 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap xl:flex-nowrap items-center justify-between gap-2.5 sm:gap-3 py-2.5 sm:py-3">
         
         <!-- Left: Logo & Brand Title -->
-        <div class="flex items-center space-x-3 shrink-0">
-          <div class="flex items-center space-x-3">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-700 via-indigo-600 to-sky-500 flex items-center justify-center shadow-md shadow-blue-600/20 text-white font-extrabold text-base tracking-wider shrink-0">
+        <div class="flex items-center space-x-2.5 sm:space-x-3 min-w-0 flex-1 sm:flex-initial">
+          <div class="flex items-center space-x-2.5 sm:space-x-3 min-w-0">
+            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-blue-700 via-indigo-600 to-sky-500 flex items-center justify-center shadow-md shadow-blue-600/20 text-white font-extrabold text-sm sm:text-base tracking-wider shrink-0">
               HR1
             </div>
-            <div>
-              <div class="flex items-center space-x-2">
-                <h1 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight whitespace-nowrap">HR1Vietnam Automation</h1>
-                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 whitespace-nowrap">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                <h1 class="text-sm sm:text-lg font-extrabold text-slate-900 tracking-tight truncate">HR1Vietnam Automation</h1>
+                <span class="inline-flex items-center px-2 sm:px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 whitespace-nowrap shrink-0">
                   <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mr-1.5 pulse-ring"></span> LIVE SYSTEM
                 </span>
               </div>
-              <p class="text-[11px] text-slate-500 font-medium whitespace-nowrap">Hệ thống Điều hành Real-Time CV • Job CRM • Báo cáo BOD</p>
+              <p class="text-[11px] text-slate-500 font-medium leading-snug sm:whitespace-nowrap">Hệ thống Điều hành Real-Time CV • Job CRM • Báo cáo BOD</p>
             </div>
           </div>
         </div>
 
-        <!-- Center: AUTO-SIZED 3-MODULE MENU (NEVER OVERFLOWS) -->
-        <nav aria-label="Module Navigation" class="inline-flex flex-wrap sm:flex-nowrap items-center justify-center gap-1.5 bg-slate-100 p-1.5 rounded-2xl border border-slate-200/90 shadow-inner shrink-0">
-          <button id="nav-btn-cv" onclick="switchGlobalModule('cv')" class="shrink-0 justify-center whitespace-nowrap py-2 px-3.5 rounded-xl text-xs font-bold transition flex items-center space-x-2 bg-blue-600 text-white shadow-sm shadow-blue-600/25">
-            <i data-lucide="file-user" class="w-4 h-4 shrink-0"></i>
-            <span>Module 1: Input CV</span>
+        <!-- Center: AUTO-SIZED 3-MODULE MENU (FULL-WIDTH ON MOBILE, NEVER OVERFLOWS) -->
+        <nav aria-label="Module Navigation" class="w-full xl:w-auto grid grid-cols-3 sm:inline-flex items-center justify-center gap-1 sm:gap-1.5 bg-slate-100 p-1 sm:p-1.5 rounded-2xl border border-slate-200/90 shadow-inner order-3 xl:order-2">
+          <button id="nav-btn-cv" onclick="switchGlobalModule('cv')" class="w-full sm:w-auto justify-center py-2 px-2 sm:px-3.5 rounded-xl text-[11px] sm:text-xs font-bold transition flex items-center gap-1 sm:gap-2 bg-blue-600 text-white shadow-sm shadow-blue-600/25">
+            <i data-lucide="file-user" class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0"></i>
+            <span class="truncate">Module 1: Input CV</span>
           </button>
-          <button id="nav-btn-job" onclick="switchGlobalModule('job')" class="shrink-0 justify-center whitespace-nowrap py-2 px-3.5 rounded-xl text-xs font-bold transition flex items-center space-x-2 text-slate-600 hover:text-slate-900 hover:bg-white">
-            <i data-lucide="briefcase" class="w-4 h-4 text-emerald-600 shrink-0"></i>
-            <span>Module 2: Input Job</span>
+          <button id="nav-btn-job" onclick="switchGlobalModule('job')" class="w-full sm:w-auto justify-center py-2 px-2 sm:px-3.5 rounded-xl text-[11px] sm:text-xs font-bold transition flex items-center gap-1 sm:gap-2 text-slate-600 hover:text-slate-900 hover:bg-white">
+            <i data-lucide="briefcase" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-600 shrink-0"></i>
+            <span class="truncate">Module 2: Input Job</span>
           </button>
-          <button id="nav-btn-bod" onclick="switchGlobalModule('bod')" class="shrink-0 justify-center whitespace-nowrap py-2 px-3.5 rounded-xl text-xs font-bold transition flex items-center space-x-1.5 text-amber-900 hover:text-slate-950 bg-amber-50/90 hover:bg-amber-100/80 border border-amber-300/80">
-            <i data-lucide="bar-chart-3" class="w-4 h-4 text-amber-600 shrink-0"></i>
-            <span>Module 3: BOD Report</span>
-            <span class="inline-flex items-center px-1.5 py-0.5 rounded-md text-[10px] font-extrabold bg-amber-500/20 text-amber-800 border border-amber-500/30 shrink-0">BOD</span>
+          <button id="nav-btn-bod" onclick="switchGlobalModule('bod')" class="w-full sm:w-auto justify-center py-2 px-2 sm:px-3.5 rounded-xl text-[11px] sm:text-xs font-bold transition flex items-center gap-1 sm:gap-1.5 text-amber-900 hover:text-slate-950 bg-amber-50/90 hover:bg-amber-100/80 border border-amber-300/80">
+            <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-600 shrink-0"></i>
+            <span class="truncate">Module 3: BOD</span>
+            <span class="hidden sm:inline-flex items-center px-1.5 py-0.5 rounded-md text-[10px] font-extrabold bg-amber-500/20 text-amber-800 border border-amber-500/30 shrink-0">BOD</span>
           </button>
         </nav>
 
         <!-- Right: Working Hours, Admin QC & Refresh Controls -->
-        <div class="flex items-center space-x-2 shrink-0">
+        <div class="w-full sm:w-auto flex items-center justify-between sm:justify-end gap-2 order-2 xl:order-3">
           <div class="hidden 2xl:flex items-center space-x-1.5 px-2.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 border border-slate-200 text-slate-600 whitespace-nowrap">
             <i data-lucide="clock" class="w-3.5 h-3.5 text-blue-600"></i>
             <span>08:30 - 17:30 VN</span>
@@ -137,7 +174,7 @@
   </header>
 
   <!-- MAIN CONTAINER (FULL-WIDTH RESPONSIVE) -->
-  <main class="w-full max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1 space-y-8">
+  <main class="w-full max-w-[1920px] mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-8 flex-1 space-y-5 sm:space-y-8">
 
     <!-- ========================================== -->
     <!-- MODULE 1: INPUT CV CRM DASHBOARD           -->
@@ -154,14 +191,14 @@
             <i data-lucide="sparkles" class="w-4 h-4"></i>
             <span>Tổng Kết Lũy Kế Toàn Dự Án (Từ Khởi Động Đến Hiện Tại)</span>
           </div>
-          <div class="flex items-baseline space-x-3 mt-1">
-            <span id="grand-total-processed" class="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight">2,016+</span>
-            <span class="text-base sm:text-lg font-semibold text-slate-700">Hồ sơ ứng viên đã được xử lý vào CRM</span>
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1 mt-1">
+            <span id="grand-total-processed" class="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight">2,016+</span>
+            <span class="text-sm sm:text-lg font-semibold text-slate-700">Hồ sơ ứng viên đã được xử lý vào CRM</span>
           </div>
           <p class="text-xs text-slate-500 mt-2">Bao gồm toàn bộ hồ sơ tiếp nhận Real-time (Mailbox + Website) và toàn bộ hồ sơ Backlog cũ được chuẩn hóa (Tổng kho CRM đã quét rà soát sạch: <span id="hero-crm-pool-total" class="font-semibold text-slate-700">105,955</span> hồ sơ trên toàn hệ thống).</p>
         </div>
 
-        <div class="flex items-center space-x-3 self-start lg:self-center">
+        <div class="flex flex-wrap items-center gap-2 sm:gap-3 self-start lg:self-center">
           <span class="inline-flex items-center px-3 py-1.5 rounded-xl bg-emerald-500/10 text-emerald-600 border border-emerald-500/20 text-xs font-bold whitespace-nowrap">
             <span class="w-2 h-2 rounded-full bg-emerald-400 mr-2 animate-pulse"></span> Vận Hành Tự Động 24/7
           </span>
@@ -549,6 +586,7 @@
           </div>
         </div>
 
+        <div class="overflow-x-auto w-full">
         <table class="w-full text-left border-collapse text-xs min-w-[850px]">
           <thead>
             <tr class="border-b border-slate-200 bg-slate-50/80 text-slate-500 font-semibold uppercase tracking-wider text-[11px] whitespace-nowrap">
@@ -566,6 +604,7 @@
             </tr>
           </tbody>
         </table>
+        </div>
 
         <!-- BACKLOG PAGINATION CONTROLS -->
         <div id="backlog-pagination" class="p-4 px-6 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4 text-xs">
@@ -946,12 +985,12 @@
               <p class="text-xs text-slate-500 mt-1">Cập nhật tức thời các vị trí vừa được bóc tách từ hòm thư nội bộ và tạo mới trên CRM</p>
             </div>
 
-            <div class="flex items-center space-x-3">
-              <div class="relative">
+            <div class="flex flex-wrap items-center gap-2 sm:gap-3 w-full sm:w-auto">
+              <div class="relative flex-1 sm:flex-initial">
                 <i data-lucide="search" class="w-4 h-4 text-slate-500 absolute left-3 top-1/2 -translate-y-1/2"></i>
-                <input type="text" id="job-search-input" oninput="filterJobTable()" placeholder="Tìm chức danh, công ty, người yêu cầu..." class="pl-9 pr-4 py-2 bg-white border border-slate-300 rounded-xl text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-emerald-500 w-64 transition">
+                <input type="text" id="job-search-input" oninput="filterJobTable()" placeholder="Tìm chức danh, công ty, người yêu cầu..." class="pl-9 pr-4 py-2 bg-white border border-slate-300 rounded-xl text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-emerald-500 w-full sm:w-64 transition">
               </div>
-              <select id="job-status-filter" onchange="filterJobTable()" class="bg-white border border-slate-300 rounded-xl px-3 py-2 text-xs text-slate-700 focus:outline-none focus:border-emerald-500">
+              <select id="job-status-filter" onchange="filterJobTable()" class="w-full sm:w-auto bg-white border border-slate-300 rounded-xl px-3 py-2 text-xs text-slate-700 focus:outline-none focus:border-emerald-500">
                 <option value="all">Tất cả trạng thái</option>
                 <option value="open_urgent">Open - Urgent</option>
                 <option value="open_slowdown">Open - Slowdown</option>
@@ -2399,7 +2438,7 @@
       const jobBtn = document.getElementById('nav-btn-job');
       const bodBtn = document.getElementById('nav-btn-bod');
 
-      const baseBtn = 'shrink-0 justify-center whitespace-nowrap py-2 px-3.5 rounded-xl text-xs font-bold transition flex items-center space-x-2';
+      const baseBtn = 'w-full sm:w-auto justify-center py-2 px-2 sm:px-3.5 rounded-xl text-[11px] sm:text-xs font-bold transition flex items-center gap-1 sm:gap-2 min-w-0';
       const inactiveClass = `${baseBtn} text-slate-600 hover:text-slate-900 hover:bg-white`;
       const inactiveBodClass = 'shrink-0 justify-center whitespace-nowrap py-2 px-3.5 rounded-xl text-xs font-bold transition flex items-center space-x-1.5 text-amber-900 hover:text-slate-950 bg-amber-50/90 hover:bg-amber-100/80 border border-amber-300/80';
 
