@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "HR1Vietnam CV & CRM Automation Executive Dashboard",
-    "last_updated": "2026-12-11 13:04:38",
+    "last_updated": "2026-12-11 13:05:24",
     "today_date": "2026-12-11",
     "timezone": "Asia/Ho_Chi_Minh (VN Time)",
     "is_working_hours": true
@@ -3746,24 +3746,13 @@
   ],
   "data_hygiene": {
     "unique_audited_profiles": 85678,
-    "total_audit_scans": 92167,
-    "cleaned_profiles": 18677,
-    "exps_purged": 134,
-    "edus_purged": 35000,
+    "total_audit_scans": 86846,
+    "cleaned_profiles": 14978,
+    "exps_purged": 101,
+    "edus_purged": 34990,
     "self_assess_cleared": 303,
-    "total_records_purged": 35437,
+    "total_records_purged": 35394,
     "ai_cost_vnd": 0,
-    "tier1_zero_token": {
-      "audited": 5321,
-      "updated": 3699,
-      "name_normalized": 2016,
-      "gender_fixed": 446,
-      "industries_enriched": 2324,
-      "phone_normalized": 98,
-      "exps_purged": 33,
-      "edus_purged": 10,
-      "sa_cleared": 0
-    },
     "waves": [
       {
         "wave": "Group A (2023-2026)",
@@ -3804,18 +3793,6 @@
         "edus_purged": 1368,
         "self_assess_cleared": 4,
         "total_purged": 1383
-      },
-      {
-        "wave": "Tầng 1 Chuẩn hóa DB cũ (0đ)",
-        "cleaned_profiles": 3699,
-        "exps_purged": 33,
-        "edus_purged": 10,
-        "self_assess_cleared": 0,
-        "total_purged": 43,
-        "name_normalized": 2016,
-        "gender_fixed": 446,
-        "industries_enriched": 2324,
-        "phone_normalized": 98
       }
     ]
   },
@@ -3854,11 +3831,11 @@
     },
     {
       "phase": "Giai đoạn 5: Tổng Rà Soát Sâu (Deep Audit) & Dọn Sạch Rác Toàn CRM — 0đ Token",
-      "date_range": "24/11/2026 - 11/12/2026",
+      "date_range": "24/11/2026 - 29/11/2026",
       "status": "completed",
       "badge": "Hoàn thành 100%",
-      "description": "Thực hiện Deep Audit 0đ token trên 85,678 hồ sơ duy nhất (92,167 lượt đối soát từ 2015–2026); phục hồi Đợt 2 (246 PDF & 53 ca lỗi), bổ sung Strict Append-Only Đợt 1 (692 hồ sơ), Phase 3 Phương án 1 (2,572 hồ sơ 3A + 3B Mgr+), chạy Tầng 1 chuẩn hóa 0đ (3,699 hồ sơ DB cũ) và dọn sạch 18,677 hồ sơ.",
-      "metrics": "Đã rà soát sâu 85,678 hồ sơ, làm giàu 3,563 CV lịch sử + chuẩn hóa 0đ 3,699 hồ sơ DB cũ (2,324 ngành nghề, 2,016 tên, 446 giới tính) & gỡ 35,437 bản ghi rác."
+      "description": "Thực hiện Deep Audit 0đ token trên 85,678 hồ sơ duy nhất (86,846 lượt đối soát từ 2015–2026); phục hồi Đợt 2 (246 PDF & 53 ca lỗi), bổ sung Strict Append-Only Đợt 1 (692 hồ sơ), Phase 3 Phương án 1 (2,572 hồ sơ 3A + 3B Mgr+), và dọn sạch 14,978 hồ sơ dính rác placeholder.",
+      "metrics": "Đã rà soát sâu 85,678 hồ sơ, làm giàu thêm 3,563 CV lịch sử (Append-Only) & gỡ bỏ 35,394 bản ghi rác (101 KN, 34,990 HV, 303 mô tả ảo)."
     },
     {
       "phase": "Giai đoạn 6: Chế Độ Ưu Tiên 100% Luồng Real-Time & Vận Hành Liên Tục",
@@ -3877,7 +3854,7 @@
     "backlog_status": "HOÀN TẤT 100% (STANDBY)",
     "crm_online": true,
     "crm_error": "",
-    "last_heartbeat_seconds_ago": 10.8,
+    "last_heartbeat_seconds_ago": 40.3,
     "supervisor_running": true,
     "supervisor_healthy": true,
     "api_tier": "Google Gemini Paid 2 (Prepay Active)",
