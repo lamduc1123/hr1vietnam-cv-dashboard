@@ -1,21 +1,21 @@
 {
   "metadata": {
     "title": "HR1Vietnam CV & CRM Automation Executive Dashboard",
-    "last_updated": "2026-12-19 23:59:13",
-    "today_date": "2026-12-19",
+    "last_updated": "2026-12-20 00:00:37",
+    "today_date": "2026-12-20",
     "timezone": "Asia/Ho_Chi_Minh (VN Time)",
     "is_working_hours": false
   },
   "today": {
-    "date": "2026-12-19",
-    "date_display": "Hôm nay, 19/12/2026",
-    "total_processed": 4,
-    "realtime_count": 4,
-    "realtime_created": 1,
-    "realtime_updated": 3,
+    "date": "2026-12-20",
+    "date_display": "Hôm nay, 20/12/2026",
+    "total_processed": 0,
+    "realtime_count": 0,
+    "realtime_created": 0,
+    "realtime_updated": 0,
     "backlog_count": 0,
     "target_daily": 300,
-    "completion_rate_pct": 1.3,
+    "completion_rate_pct": 0.0,
     "current_mode": "OVERNIGHT_MODE",
     "mode_badge": "🌙 Cày Đêm Tự Động (Overnight Turbo Active)",
     "mode_desc": "Vận hành cày backlog xuyên đêm khi mở máy: Mẻ 20 CVs • Chu kỳ 30s",
@@ -25,23 +25,23 @@
       {
         "key": "morning",
         "label": "Ca Sáng (08:30 - 11:59)",
-        "count": 1,
-        "status": "completed",
-        "badge": "Đã hoàn tất"
+        "count": 0,
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "lunch",
         "label": "Ca Trưa Turbo (12:00 - 13:00)",
-        "count": 1,
-        "status": "completed",
-        "badge": "Đã kết thúc"
+        "count": 0,
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "afternoon",
         "label": "Ca Chiều (13:00 - 17:30)",
-        "count": 2,
-        "status": "completed",
-        "badge": "Đã hoàn tất"
+        "count": 0,
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "overnight",
@@ -51,75 +51,10 @@
         "badge": "Đang cày đêm"
       }
     ],
-    "hourly_chart": [
-      {
-        "hour": "08:00",
-        "count": 0
-      },
-      {
-        "hour": "09:00",
-        "count": 1
-      },
-      {
-        "hour": "10:00",
-        "count": 0
-      },
-      {
-        "hour": "11:00",
-        "count": 0
-      },
-      {
-        "hour": "12:00",
-        "count": 1
-      },
-      {
-        "hour": "13:00",
-        "count": 0
-      },
-      {
-        "hour": "14:00",
-        "count": 0
-      },
-      {
-        "hour": "15:00",
-        "count": 2
-      },
-      {
-        "hour": "16:00",
-        "count": 0
-      },
-      {
-        "hour": "17:00",
-        "count": 0
-      },
-      {
-        "hour": "18:00",
-        "count": 0
-      },
-      {
-        "hour": "19:00",
-        "count": 0
-      },
-      {
-        "hour": "20:00",
-        "count": 0
-      },
-      {
-        "hour": "21:00",
-        "count": 0
-      },
-      {
-        "hour": "22:00",
-        "count": 0
-      },
-      {
-        "hour": "23:00",
-        "count": 0
-      }
-    ],
+    "hourly_chart": [],
     "sources": {
-      "Consultants": 1,
-      "Website": 2,
+      "Consultants": 0,
+      "Website": 0,
       "CRM Backlog": 0
     }
   },
@@ -280,61 +215,16 @@
     "unique_consultants": 39
   },
   "realtime": {
-    "total_today": 4,
-    "created_today": 1,
-    "updated_today": 3,
+    "total_today": 0,
+    "created_today": 0,
+    "updated_today": 0,
     "pending_inbox": 0,
     "sources": {
-      "Consultants": 1,
-      "Website": 2,
-      "Other": 1
+      "Consultants": 0,
+      "Website": 0,
+      "Other": 0
     },
-    "candidates": [
-      {
-        "time": "15:53:26",
-        "timestamp": "2026-12-19T15:53:26.954202+07:00",
-        "candidate_name": "NGUYEN T*** L***",
-        "candidate_id": "108732",
-        "crm_url": "",
-        "action": "updated",
-        "source": "Ứng viên submit CV",
-        "file_name": "191553cv-nguyen-the-loc-eng.pdf",
-        "status": "success"
-      },
-      {
-        "time": "15:53:04",
-        "timestamp": "2026-12-19T15:53:04.107402+07:00",
-        "candidate_name": "NGUYEN T*** L***",
-        "candidate_id": "108731",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Job Website",
-        "file_name": "cv-nguyen-the-loc-eng.pdf",
-        "status": "success"
-      },
-      {
-        "time": "12:01:03",
-        "timestamp": "2026-12-19T12:01:03.368775+07:00",
-        "candidate_name": "NGUYEN P*** T***",
-        "candidate_id": "108730",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Job Website",
-        "file_name": "thinh-nguyen-resume-1.pdf",
-        "status": "success"
-      },
-      {
-        "time": "09:49:57",
-        "timestamp": "2026-12-19T09:49:57.321603+07:00",
-        "candidate_name": "NGUYEN P*** B***",
-        "candidate_id": "108729",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: cu***@hr1vietnam.com",
-        "file_name": "NGUYEN PHU BINH.pdf",
-        "status": "success"
-      }
-    ]
+    "candidates": []
   },
   "backlog": {
     "total": 31695,
@@ -3856,7 +3746,7 @@
     "backlog_status": "HOÀN TẤT 100% (STANDBY)",
     "crm_online": true,
     "crm_error": "",
-    "last_heartbeat_seconds_ago": 3.9,
+    "last_heartbeat_seconds_ago": 4.2,
     "supervisor_running": true,
     "supervisor_healthy": true,
     "api_tier": "Google Gemini Paid 2 (Prepay Active)",
