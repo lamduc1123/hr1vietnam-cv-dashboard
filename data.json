@@ -1,21 +1,21 @@
 {
   "metadata": {
     "title": "HR1Vietnam CV & CRM Automation Executive Dashboard",
-    "last_updated": "2026-12-20 23:59:17",
-    "today_date": "2026-12-20",
+    "last_updated": "2026-12-21 00:00:41",
+    "today_date": "2026-12-21",
     "timezone": "Asia/Ho_Chi_Minh (VN Time)",
     "is_working_hours": false
   },
   "today": {
-    "date": "2026-12-20",
-    "date_display": "Hôm nay, 20/12/2026",
-    "total_processed": 6,
-    "realtime_count": 6,
+    "date": "2026-12-21",
+    "date_display": "Hôm nay, 21/12/2026",
+    "total_processed": 0,
+    "realtime_count": 0,
     "realtime_created": 0,
-    "realtime_updated": 6,
+    "realtime_updated": 0,
     "backlog_count": 0,
     "target_daily": 300,
-    "completion_rate_pct": 2.0,
+    "completion_rate_pct": 0.0,
     "current_mode": "OVERNIGHT_MODE",
     "mode_badge": "🌙 Cày Đêm Tự Động (Overnight Turbo Active)",
     "mode_desc": "Vận hành cày backlog xuyên đêm khi mở máy: Mẻ 20 CVs • Chu kỳ 30s",
@@ -26,100 +26,35 @@
         "key": "morning",
         "label": "Ca Sáng (08:30 - 11:59)",
         "count": 0,
-        "status": "completed",
-        "badge": "Đã hoàn tất"
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "lunch",
         "label": "Ca Trưa Turbo (12:00 - 13:00)",
-        "count": 1,
-        "status": "completed",
-        "badge": "Đã kết thúc"
+        "count": 0,
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "afternoon",
         "label": "Ca Chiều (13:00 - 17:30)",
-        "count": 1,
-        "status": "completed",
-        "badge": "Đã hoàn tất"
+        "count": 0,
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "overnight",
         "label": "Ca Đêm Tự Động (17:30 - 08:30)",
-        "count": 4,
+        "count": 0,
         "status": "in_progress",
         "badge": "Đang cày đêm"
       }
     ],
-    "hourly_chart": [
-      {
-        "hour": "08:00",
-        "count": 0
-      },
-      {
-        "hour": "09:00",
-        "count": 0
-      },
-      {
-        "hour": "10:00",
-        "count": 0
-      },
-      {
-        "hour": "11:00",
-        "count": 0
-      },
-      {
-        "hour": "12:00",
-        "count": 1
-      },
-      {
-        "hour": "13:00",
-        "count": 1
-      },
-      {
-        "hour": "14:00",
-        "count": 0
-      },
-      {
-        "hour": "15:00",
-        "count": 0
-      },
-      {
-        "hour": "16:00",
-        "count": 0
-      },
-      {
-        "hour": "17:00",
-        "count": 0
-      },
-      {
-        "hour": "18:00",
-        "count": 0
-      },
-      {
-        "hour": "19:00",
-        "count": 0
-      },
-      {
-        "hour": "20:00",
-        "count": 0
-      },
-      {
-        "hour": "21:00",
-        "count": 1
-      },
-      {
-        "hour": "22:00",
-        "count": 1
-      },
-      {
-        "hour": "23:00",
-        "count": 1
-      }
-    ],
+    "hourly_chart": [],
     "sources": {
       "Consultants": 0,
-      "Website": 4,
+      "Website": 0,
       "CRM Backlog": 0
     }
   },
@@ -280,83 +215,16 @@
     "unique_consultants": 39
   },
   "realtime": {
-    "total_today": 6,
+    "total_today": 0,
     "created_today": 0,
-    "updated_today": 6,
+    "updated_today": 0,
     "pending_inbox": 0,
     "sources": {
       "Consultants": 0,
-      "Website": 4,
-      "Other": 2
+      "Website": 0,
+      "Other": 0
     },
-    "candidates": [
-      {
-        "time": "23:39:25",
-        "timestamp": "2026-12-20T23:39:25.422165+07:00",
-        "candidate_name": "MAN T***",
-        "candidate_id": "108737",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Job Website",
-        "file_name": "man-tran-senior-backend-engineer.pdf",
-        "status": "success"
-      },
-      {
-        "time": "22:42:23",
-        "timestamp": "2026-12-20T22:42:23.516624+07:00",
-        "candidate_name": "JAY V***",
-        "candidate_id": "108736",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Job Website",
-        "file_name": "jay-vicente-cv-1-1.pdf",
-        "status": "success"
-      },
-      {
-        "time": "21:59:17",
-        "timestamp": "2026-12-20T21:59:17.082278+07:00",
-        "candidate_name": "BUI H*** K*** L***",
-        "candidate_id": "102415",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Job Website",
-        "file_name": "bui-hoang-kim-long-financial-analyst-cv.pdf",
-        "status": "success"
-      },
-      {
-        "time": "13:49:55",
-        "timestamp": "2026-12-20T13:49:55.320949+07:00",
-        "candidate_name": "VINH T***",
-        "candidate_id": "108735",
-        "crm_url": "",
-        "action": "updated",
-        "source": "Ứng viên submit CV",
-        "file_name": "201349vinh-cv-bm27.pdf",
-        "status": "success"
-      },
-      {
-        "time": "12:38:21",
-        "timestamp": "2026-12-20T12:38:21.521187+07:00",
-        "candidate_name": "CHEN J*** L***",
-        "candidate_id": "108734",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Job Website",
-        "file_name": "chen-jung-lucv.pdf",
-        "status": "success"
-      },
-      {
-        "time": "00:24:56",
-        "timestamp": "2026-12-20T00:24:56.685354+07:00",
-        "candidate_name": "SYED W*** G***",
-        "candidate_id": "108733",
-        "crm_url": "",
-        "action": "updated",
-        "source": "Ứng viên submit CV",
-        "file_name": "200024syed-waqa-gilani-dec-2026.pdf",
-        "status": "success"
-      }
-    ]
+    "candidates": []
   },
   "backlog": {
     "total": 31695,
@@ -3886,7 +3754,7 @@
     "backlog_status": "HOÀN TẤT 100% (STANDBY)",
     "crm_online": true,
     "crm_error": "",
-    "last_heartbeat_seconds_ago": 4.1,
+    "last_heartbeat_seconds_ago": 4.0,
     "supervisor_running": true,
     "supervisor_healthy": true,
     "api_tier": "Google Gemini Paid 2 (Prepay Active)",
