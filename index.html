@@ -308,6 +308,7 @@
             </div>
             <div id="rt-ch-web-total" class="text-xl font-black text-slate-900 mt-1">--</div>
             <div id="rt-ch-web-sub" class="text-[11px] text-slate-600 mt-0.5">-- mới • -- cập nhật</div>
+            <div id="rt-ch-web-sites" class="text-[10px] text-emerald-800/90 mt-1 flex flex-wrap gap-x-2 gap-y-0.5 leading-tight"></div>
           </div>
 
           <div class="p-3 rounded-xl bg-amber-50/80 border border-amber-200/80">
@@ -1908,6 +1909,19 @@
         fillCh('input4', 'input4');
         fillCh('website', 'web');
         fillCh('info', 'info');
+        const wsEl = document.getElementById('rt-ch-web-sites');
+        if (wsEl && rc.website_breakdown) {
+          const wb = rc.website_breakdown;
+          const parts = [
+            `<span>hr1vietnam: <strong>${Number(wb.hr1vietnam?.total || 0)}</strong></span>`,
+            `<span>hr1jobs: <strong>${Number(wb.hr1jobs?.total || 0)}</strong></span>`,
+            `<span>hr1tech: <strong>${Number(wb.hr1tech?.total || 0)}</strong></span>`,
+          ];
+          if (Number(wb.unknown?.total || 0) > 0) {
+            parts.push(`<span>Khác: <strong>${Number(wb.unknown.total)}</strong></span>`);
+          }
+          wsEl.innerHTML = parts.join(' • ');
+        }
       }
         if (hCln) hCln.innerText = Number(h.cleaned_profiles || 0).toLocaleString();
         if (hPrg) hPrg.innerText = Number(h.total_records_purged || 0).toLocaleString();
