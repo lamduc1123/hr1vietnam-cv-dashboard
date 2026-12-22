@@ -1,21 +1,21 @@
 {
   "metadata": {
     "title": "HR1Vietnam CV & CRM Automation Executive Dashboard",
-    "last_updated": "2026-12-22 23:59:15",
-    "today_date": "2026-12-22",
+    "last_updated": "2026-12-23 00:00:40",
+    "today_date": "2026-12-23",
     "timezone": "Asia/Ho_Chi_Minh (VN Time)",
     "is_working_hours": false
   },
   "today": {
-    "date": "2026-12-22",
-    "date_display": "Hôm nay, 22/12/2026",
-    "total_processed": 34,
-    "realtime_count": 34,
-    "realtime_created": 19,
-    "realtime_updated": 15,
+    "date": "2026-12-23",
+    "date_display": "Hôm nay, 23/12/2026",
+    "total_processed": 0,
+    "realtime_count": 0,
+    "realtime_created": 0,
+    "realtime_updated": 0,
     "backlog_count": 0,
     "target_daily": 300,
-    "completion_rate_pct": 11.3,
+    "completion_rate_pct": 0.0,
     "current_mode": "OVERNIGHT_MODE",
     "mode_badge": "🌙 Cày Đêm Tự Động (Overnight Turbo Active)",
     "mode_desc": "Vận hành cày backlog xuyên đêm khi mở máy: Mẻ 20 CVs • Chu kỳ 30s",
@@ -25,101 +25,36 @@
       {
         "key": "morning",
         "label": "Ca Sáng (08:30 - 11:59)",
-        "count": 14,
-        "status": "completed",
-        "badge": "Đã hoàn tất"
+        "count": 0,
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "lunch",
         "label": "Ca Trưa Turbo (12:00 - 13:00)",
         "count": 0,
-        "status": "completed",
-        "badge": "Đã kết thúc"
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "afternoon",
         "label": "Ca Chiều (13:00 - 17:30)",
-        "count": 17,
-        "status": "completed",
-        "badge": "Đã hoàn tất"
+        "count": 0,
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "overnight",
         "label": "Ca Đêm Tự Động (17:30 - 08:30)",
-        "count": 3,
+        "count": 0,
         "status": "in_progress",
         "badge": "Đang cày đêm"
       }
     ],
-    "hourly_chart": [
-      {
-        "hour": "08:00",
-        "count": 0
-      },
-      {
-        "hour": "09:00",
-        "count": 2
-      },
-      {
-        "hour": "10:00",
-        "count": 4
-      },
-      {
-        "hour": "11:00",
-        "count": 8
-      },
-      {
-        "hour": "12:00",
-        "count": 0
-      },
-      {
-        "hour": "13:00",
-        "count": 3
-      },
-      {
-        "hour": "14:00",
-        "count": 3
-      },
-      {
-        "hour": "15:00",
-        "count": 5
-      },
-      {
-        "hour": "16:00",
-        "count": 4
-      },
-      {
-        "hour": "17:00",
-        "count": 5
-      },
-      {
-        "hour": "18:00",
-        "count": 0
-      },
-      {
-        "hour": "19:00",
-        "count": 0
-      },
-      {
-        "hour": "20:00",
-        "count": 0
-      },
-      {
-        "hour": "21:00",
-        "count": 0
-      },
-      {
-        "hour": "22:00",
-        "count": 0
-      },
-      {
-        "hour": "23:00",
-        "count": 0
-      }
-    ],
+    "hourly_chart": [],
     "sources": {
-      "Consultants": 30,
-      "Website": 4,
+      "Consultants": 0,
+      "Website": 0,
       "CRM Backlog": 0
     }
   },
@@ -310,391 +245,16 @@
     "unique_consultants": 39
   },
   "realtime": {
-    "total_today": 34,
-    "created_today": 19,
-    "updated_today": 15,
+    "total_today": 0,
+    "created_today": 0,
+    "updated_today": 0,
     "pending_inbox": 0,
     "sources": {
-      "Consultants": 30,
-      "Website": 4,
+      "Consultants": 0,
+      "Website": 0,
       "Other": 0
     },
-    "candidates": [
-      {
-        "time": "17:53:52",
-        "timestamp": "2026-12-22T17:53:52.050684+07:00",
-        "candidate_name": "TRAN T*** N*** Y***",
-        "candidate_id": "108786",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV Apply Website (hr1jobs.com)",
-        "file_name": "tran-thi-nhu-yen-cv-english-dec-2026.pdf",
-        "status": "success"
-      },
-      {
-        "time": "17:34:12",
-        "timestamp": "2026-12-22T17:34:12.963359+07:00",
-        "candidate_name": "LE N*** H*** L***",
-        "candidate_id": "108785",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: hu***@hr1vietnam.com",
-        "file_name": "Le-Nguyen-Huy-Linh_Full-CV_Senior-Project-Manager_VI.pdf",
-        "status": "success"
-      },
-      {
-        "time": "17:30:41",
-        "timestamp": "2026-12-22T17:30:41.270057+07:00",
-        "candidate_name": "LIEU T*** G***",
-        "candidate_id": "77932",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Website (hr1vietnam.com)",
-        "file_name": "cv-lieu-truong-giang-vn.docx",
-        "status": "success"
-      },
-      {
-        "time": "17:14:39",
-        "timestamp": "2026-12-22T17:14:39.992334+07:00",
-        "candidate_name": "LE T*** T*** T***",
-        "candidate_id": "108784",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: tu***@hr1vietnam.com",
-        "file_name": "Le Thi Thanh Tuyen - Legal Officer - Service Trading - CV Career Viet 2026 - Open.pdf",
-        "status": "success"
-      },
-      {
-        "time": "17:04:31",
-        "timestamp": "2026-12-22T17:04:31.763972+07:00",
-        "candidate_name": "DAU L*** D***",
-        "candidate_id": "108783",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: tr***@hr1vietnam.com",
-        "file_name": "CV - LÊ ĐÌNH ĐẤU PD ENG .pdf",
-        "status": "success"
-      },
-      {
-        "time": "16:27:59",
-        "timestamp": "2026-12-22T16:27:59.345541+07:00",
-        "candidate_name": "NGOC Q*** T***",
-        "candidate_id": "108782",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: my***@hr1vietnam.com",
-        "file_name": "Profile Sourcing Purchasing Tran Ngoc Quang Long An Manufacturing Airspeed.pdf",
-        "status": "success"
-      },
-      {
-        "time": "16:21:49",
-        "timestamp": "2026-12-22T16:21:49.360712+07:00",
-        "candidate_name": "NGUYEN D*** P***",
-        "candidate_id": "108774",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: ha***@hr1vietnam.com",
-        "file_name": "CV Phong Nov ADM (EN) 2026.docx",
-        "status": "success"
-      },
-      {
-        "time": "16:08:23",
-        "timestamp": "2026-12-22T16:08:23.431558+07:00",
-        "candidate_name": "LE P*** Q*** A***",
-        "candidate_id": "108781",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: cu***@hr1vietnam.com",
-        "file_name": "LE PHAN QUYNH ANH.pdf",
-        "status": "success"
-      },
-      {
-        "time": "16:04:29",
-        "timestamp": "2026-12-22T16:04:29.905641+07:00",
-        "candidate_name": "TRAN H*** D***",
-        "candidate_id": "108651",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: th***@hr1vietnam.com",
-        "file_name": "CV - Trần Hữu Đức- sales export- Aluminum.pdf",
-        "status": "success"
-      },
-      {
-        "time": "15:32:33",
-        "timestamp": "2026-12-22T15:32:33.896524+07:00",
-        "candidate_name": "VO L*** M*** N***",
-        "candidate_id": "77000",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: th***@hr1vietnam.com",
-        "file_name": "Warehouse Manager_Ngoc Vo'CV.pdf",
-        "status": "success"
-      },
-      {
-        "time": "15:30:58",
-        "timestamp": "2026-12-22T15:30:58.309311+07:00",
-        "candidate_name": "PHAM V*** A*** T***",
-        "candidate_id": "108780",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: cu***@hr1vietnam.com",
-        "file_name": "PHAM VAN ANH TUAN.pdf",
-        "status": "success"
-      },
-      {
-        "time": "15:23:12",
-        "timestamp": "2026-12-22T15:23:12.307299+07:00",
-        "candidate_name": "NGUYEN V*** T***",
-        "candidate_id": "108779",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: ma***@mail.hr1vietnam.com",
-        "file_name": "Nguyen-Van-Trong-CV-In ấn.pdf",
-        "status": "success"
-      },
-      {
-        "time": "15:12:30",
-        "timestamp": "2026-12-22T15:12:30.941668+07:00",
-        "candidate_name": "NGUYEN V*** T*** A***",
-        "candidate_id": "71796",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Website (hr1jobs.com)",
-        "file_name": "cv-nguyen-vuong-thuy-an-27.docx",
-        "status": "success"
-      },
-      {
-        "time": "15:02:29",
-        "timestamp": "2026-12-22T15:02:29.162628+07:00",
-        "candidate_name": "TRAN N*** Q*** D***",
-        "candidate_id": "108775",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: th***@hr1vietnam.com",
-        "file_name": "Tran Nguyen Quoc Dat - ENG.pdf",
-        "status": "success"
-      },
-      {
-        "time": "14:47:48",
-        "timestamp": "2026-12-22T14:47:48.818314+07:00",
-        "candidate_name": "DO T*** M*** A***",
-        "candidate_id": "108778",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: qu***@hr1vietnam.com",
-        "file_name": "Do Thi Mai Van_Admin & Legal_1991.pdf",
-        "status": "success"
-      },
-      {
-        "time": "14:41:19",
-        "timestamp": "2026-12-22T14:41:19.713619+07:00",
-        "candidate_name": "BUI N*** P*** U***",
-        "candidate_id": "108777",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: ma***@hr1vietnam.com",
-        "file_name": "CV_BÙI NGUYỄN PHƯƠNG UYÊN.pdf",
-        "status": "success"
-      },
-      {
-        "time": "14:40:50",
-        "timestamp": "2026-12-22T14:40:50.226325+07:00",
-        "candidate_name": "NGO T*** K*** T***",
-        "candidate_id": "108776",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: ma***@hr1vietnam.com",
-        "file_name": "CV - Ngô Thị Kiều Trinh (Logistics & Chuỗi cung ứng).pdf",
-        "status": "success"
-      },
-      {
-        "time": "13:35:06",
-        "timestamp": "2026-12-22T13:35:06.973404+07:00",
-        "candidate_name": "NGUYEN T*** N***",
-        "candidate_id": "45189",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Website (hr1vietnam.com)",
-        "file_name": "nguyen-thanh-nam-business-unit-head-english-cv.pdf",
-        "status": "success"
-      },
-      {
-        "time": "13:27:42",
-        "timestamp": "2026-12-22T13:27:42.636576+07:00",
-        "candidate_name": "NAM P***",
-        "candidate_id": "9933",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: ma***@hr1vietnam.com",
-        "file_name": "Nam_Pham_CV_Updated.pdf",
-        "status": "success"
-      },
-      {
-        "time": "13:14:34",
-        "timestamp": "2026-12-22T13:14:34.035645+07:00",
-        "candidate_name": "NGUYEN D*** T***",
-        "candidate_id": "108767",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: vy***@hr1vietnam.com",
-        "file_name": "nguyen dinh thành.pdf",
-        "status": "success"
-      },
-      {
-        "time": "11:57:32",
-        "timestamp": "2026-12-22T11:57:32.418185+07:00",
-        "candidate_name": "VO C*** Y***",
-        "candidate_id": "108773",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: ng***@hr1vietnam.com",
-        "file_name": "VoChauYen_FinancialReportingExecutive.pdf",
-        "status": "success"
-      },
-      {
-        "time": "11:45:50",
-        "timestamp": "2026-12-22T11:45:50.710700+07:00",
-        "candidate_name": "DAO T*** H***",
-        "candidate_id": "44601",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: cu***@hr1vietnam.com",
-        "file_name": "ĐÀO HỒNG - CV updated.pdf",
-        "status": "success"
-      },
-      {
-        "time": "11:38:19",
-        "timestamp": "2026-12-22T11:38:19.344159+07:00",
-        "candidate_name": "VUONG X*** C*** D***",
-        "candidate_id": "108772",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: my***@hr1vietnam.com",
-        "file_name": "Vuong Xuan Chi Dai Sourcing Procurement Purchasing Chinese.pdf",
-        "status": "success"
-      },
-      {
-        "time": "11:37:46",
-        "timestamp": "2026-12-22T11:37:46.470004+07:00",
-        "candidate_name": "PHAM V*** P***",
-        "candidate_id": "19607",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: my***@mail.hr1vietnam.com",
-        "file_name": "PHAM_VAN_PHONG_CV_QA_MANAGER Bình Dương.pdf",
-        "status": "success"
-      },
-      {
-        "time": "11:28:11",
-        "timestamp": "2026-12-22T11:28:11.212384+07:00",
-        "candidate_name": "NGUYEN T*** D***",
-        "candidate_id": "108771",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: my***@hr1vietnam.com",
-        "file_name": "NGUYỄN TUẤN ĐẠT - HRBP_ TEAM LEADER.pdf",
-        "status": "success"
-      },
-      {
-        "time": "11:27:40",
-        "timestamp": "2026-12-22T11:27:40.407867+07:00",
-        "candidate_name": "TRAN T*** N*** T***",
-        "candidate_id": "108770",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: my***@hr1vietnam.com",
-        "file_name": "CV_Hallie Tran_HR_Specialist_English.pdf",
-        "status": "success"
-      },
-      {
-        "time": "11:25:04",
-        "timestamp": "2026-12-22T11:25:04.664911+07:00",
-        "candidate_name": "MUHAMMAD R***",
-        "candidate_id": "9302",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: ma***@hr1vietnam.com",
-        "file_name": "CV~RAMZAN~AUG23U.pdf",
-        "status": "success"
-      },
-      {
-        "time": "11:05:07",
-        "timestamp": "2026-12-22T11:05:07.309853+07:00",
-        "candidate_name": "LE N*** N*** M***",
-        "candidate_id": "108769",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: cu***@hr1vietnam.com",
-        "file_name": "LE NGUYEN MINH NHAT.pdf",
-        "status": "success"
-      },
-      {
-        "time": "10:46:22",
-        "timestamp": "2026-12-22T10:46:22.808638+07:00",
-        "candidate_name": "HUYNH N*** L***",
-        "candidate_id": "7475",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: cu***@hr1vietnam.com",
-        "file_name": "Huynh Ngoc Lan Curriculum Vitae.pdf",
-        "status": "success"
-      },
-      {
-        "time": "10:42:35",
-        "timestamp": "2026-12-22T10:42:35.047434+07:00",
-        "candidate_name": "NGUYEN T*** K*** C***",
-        "candidate_id": "26458",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: na***@hr1vietnam.com",
-        "file_name": "HR-Admin Manager- Kieu Chinh- Optimized.pdf",
-        "status": "success"
-      },
-      {
-        "time": "10:22:34",
-        "timestamp": "2026-12-22T10:22:34.349209+07:00",
-        "candidate_name": "NGUYEN H*** D***",
-        "candidate_id": "108766",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: ma***@mail.hr1vietnam.com",
-        "file_name": "CV_Nguyễn Hải Dương_In ấn.pdf",
-        "status": "success"
-      },
-      {
-        "time": "10:16:16",
-        "timestamp": "2026-12-22T10:16:16.921976+07:00",
-        "candidate_name": "LE V*** T***",
-        "candidate_id": "108759",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: th***@hr1vietnam.com",
-        "file_name": "trung-le-fb-quan-ly-giam-sat-kho-2.pdf",
-        "status": "success"
-      },
-      {
-        "time": "09:32:13",
-        "timestamp": "2026-12-22T09:32:13.982979+07:00",
-        "candidate_name": "LE T*** C***",
-        "candidate_id": "108765",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: ha***@hr1vietnam.com",
-        "file_name": "CV Business_Development_Manager_Daisy (2).pdf",
-        "status": "success"
-      },
-      {
-        "time": "09:02:09",
-        "timestamp": "2026-12-22T09:02:09.564322+07:00",
-        "candidate_name": "MOUY L*** A***",
-        "candidate_id": "108764",
-        "crm_url": "",
-        "action": "created",
-        "source": "CV gửi từ email: ch***@hr1vietnam.com",
-        "file_name": "CV_MouyLeang ATH new update 02.pdf",
-        "status": "success"
-      }
-    ]
+    "candidates": []
   },
   "backlog": {
     "total": 31695,
@@ -4240,7 +3800,7 @@
     "backlog_status": "HOÀN TẤT 100% (STANDBY)",
     "crm_online": true,
     "crm_error": "",
-    "last_heartbeat_seconds_ago": 3.9,
+    "last_heartbeat_seconds_ago": 4.0,
     "supervisor_running": true,
     "supervisor_healthy": true,
     "api_tier": "Google Gemini Paid 2 (Prepay Active)",
