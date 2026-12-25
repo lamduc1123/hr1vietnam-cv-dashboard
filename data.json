@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "HR1Vietnam CV & CRM Automation Executive Dashboard",
-    "last_updated": "2026-12-25 11:43:40",
+    "last_updated": "2026-12-25 11:45:20",
     "today_date": "2026-12-25",
     "timezone": "Asia/Ho_Chi_Minh (VN Time)",
     "is_working_hours": true
@@ -9,13 +9,13 @@
   "today": {
     "date": "2026-12-25",
     "date_display": "Hôm nay, 25/12/2026",
-    "total_processed": 12,
-    "realtime_count": 12,
-    "realtime_created": 8,
+    "total_processed": 13,
+    "realtime_count": 13,
+    "realtime_created": 9,
     "realtime_updated": 4,
     "backlog_count": 0,
     "target_daily": 300,
-    "completion_rate_pct": 4.0,
+    "completion_rate_pct": 4.3,
     "current_mode": "NORMAL_HOURS",
     "mode_badge": "⚡ Ca Làm Việc (08:30 - 17:30)",
     "mode_desc": "Ưu tiên phản hồi Real-time 60s • Xử lý Backlog khi rảnh",
@@ -25,7 +25,7 @@
       {
         "key": "morning",
         "label": "Ca Sáng (08:30 - 11:59)",
-        "count": 12,
+        "count": 13,
         "status": "in_progress",
         "badge": "Đang chạy"
       },
@@ -66,56 +66,56 @@
       },
       {
         "hour": "11:00",
-        "count": 7
+        "count": 8
       }
     ],
     "sources": {
-      "Consultants": 11,
+      "Consultants": 12,
       "Website": 1,
       "CRM Backlog": 0
     }
   },
   "totals": {
-    "all_time_realtime": 1478,
-    "all_time_created": 567,
+    "all_time_realtime": 1479,
+    "all_time_created": 568,
     "all_time_updated": 904,
     "all_time_other": 7,
     "all_time_backlog_done": 31695,
-    "total_system_processed": 33173,
+    "total_system_processed": 33174,
     "backlog_target": 31695,
     "backlog_remaining": 0,
     "backlog_completion_percentage": 100.0,
     "crm_pool_audited": 105832,
     "admin_pre_inputted": 73421,
-    "ai_total_processed": 33173,
-    "total_standardized": 106594,
-    "total_crm_candidates": 106851,
+    "ai_total_processed": 33174,
+    "total_standardized": 106595,
+    "total_crm_candidates": 106852,
     "standardized_percentage": 99.76
   },
   "ai_usage": {
     "status": "Paid 2 (Prepay Active)",
     "tier_badge": "Google Gemini Paid 2",
     "search_grounding": "Search Grounding ON",
-    "total_tokens": 599501003,
+    "total_tokens": 599520363,
     "total_tokens_formatted": "599.5M",
-    "prompt_tokens": 458152597,
-    "output_tokens": 141348406,
-    "total_cost_usd": 382.64,
-    "total_cost_usd_formatted": "$382.64",
-    "total_cost_vnd": 9738268,
-    "total_cost_vnd_formatted": "₫9,738,268",
+    "prompt_tokens": 458166806,
+    "output_tokens": 141353557,
+    "total_cost_usd": 382.65,
+    "total_cost_usd_formatted": "$382.65",
+    "total_cost_vnd": 9738517,
+    "total_cost_vnd_formatted": "₫9,738,517",
     "job_spend_vnd": 74651,
     "job_spend_vnd_formatted": "₫74,651",
-    "billing_deducted_vnd": 10867741,
-    "billing_deducted_vnd_formatted": "₫10,867,741",
-    "billing_deducted_usd": 427.02,
+    "billing_deducted_vnd": 10867990,
+    "billing_deducted_vnd_formatted": "₫10,867,990",
+    "billing_deducted_usd": 427.03,
     "other_projects_and_tax_vnd": 1054822,
     "other_projects_and_tax_formatted": "₫1,054,822",
     "initial_prepay_vnd": 11000000.0,
     "initial_prepay_vnd_formatted": "₫11,000,000",
-    "remaining_budget_vnd": 132259,
-    "remaining_budget_vnd_formatted": "₫132,259",
-    "remaining_budget_usd": 5.2,
+    "remaining_budget_vnd": 132010,
+    "remaining_budget_vnd_formatted": "₫132,010",
+    "remaining_budget_usd": 5.19,
     "budget_used_pct": 88.53,
     "billing_used_pct": 98.8,
     "cost_per_cv_vnd": 293.6,
@@ -162,8 +162,8 @@
       "active_days": 50
     },
     "totals": {
-      "all_time_realtime": 1478,
-      "created": 567,
+      "all_time_realtime": 1479,
+      "created": 568,
       "updated": 904,
       "skipped_admin_inputted": 6,
       "hold_duplicate_conflict": 1
@@ -171,9 +171,9 @@
     "channels": {
       "input4": {
         "label": "Consultant gửi yêu cầu tới input4@",
-        "total": 1060,
-        "share_pct": 71.72,
-        "created": 448,
+        "total": 1061,
+        "share_pct": 71.74,
+        "created": 449,
         "updated": 608,
         "skipped_admin_inputted": 4,
         "hold_duplicate_conflict": 0
@@ -181,7 +181,7 @@
       "website": {
         "label": "Ứng viên chủ động Apply / Submit trên Website",
         "total": 306,
-        "share_pct": 20.7,
+        "share_pct": 20.69,
         "created": 54,
         "updated": 250,
         "skipped_admin_inputted": 2,
@@ -190,7 +190,7 @@
       "info": {
         "label": "CV Public gửi về info@",
         "total": 112,
-        "share_pct": 7.58,
+        "share_pct": 7.57,
         "created": 65,
         "updated": 46,
         "skipped_admin_inputted": 0,
@@ -252,8 +252,8 @@
         "other": 0
       },
       "2026-12": {
-        "total": 694,
-        "input4": 537,
+        "total": 695,
+        "input4": 538,
         "website": 111,
         "info": 46,
         "other": 0
@@ -262,16 +262,27 @@
     "unique_consultants": 39
   },
   "realtime": {
-    "total_today": 12,
-    "created_today": 8,
+    "total_today": 13,
+    "created_today": 9,
     "updated_today": 4,
     "pending_inbox": 0,
     "sources": {
-      "Consultants": 11,
+      "Consultants": 12,
       "Website": 1,
       "Other": 0
     },
     "candidates": [
+      {
+        "time": "11:45:15",
+        "timestamp": "2026-12-25T11:45:15.892916+07:00",
+        "candidate_name": "NGO D*** Q***",
+        "candidate_id": "108890",
+        "crm_url": "",
+        "action": "created",
+        "source": "CV gửi từ email: ha***@hr1vietnam.com",
+        "file_name": "CV_Ngo_Dinh_Quang_.pdf",
+        "status": "success"
+      },
       {
         "time": "11:41:10",
         "timestamp": "2026-12-25T11:41:10.702384+07:00",
@@ -3419,11 +3430,11 @@
   "daily_history": [
     {
       "date": "2026-12-25",
-      "total_realtime": 12,
-      "created": 8,
+      "total_realtime": 13,
+      "created": 9,
       "updated": 4,
       "backlog_count": null,
-      "grand_total": 12
+      "grand_total": 13
     },
     {
       "date": "2026-12-24",
@@ -3947,7 +3958,7 @@
       "status": "completed",
       "badge": "Hoàn thành 100%",
       "description": "Quét rà soát toàn diện 100% kho dữ liệu lịch sử CRM (2013 – 2026); dùng AI bóc tách và làm giàu thành công toàn bộ 21,085 hồ sơ Backlog thiếu thông tin; làm sạch các bản ghi lỗi/ảo và ra mắt Module 3: Báo Cáo Chiến Lược BOD (#bod).",
-      "metrics": "Hoàn tất 100% Backlog (31,695 hồ sơ AI + 73,421 hồ sơ Admin = 106,594/106,851 hồ sơ hoàn chỉnh)."
+      "metrics": "Hoàn tất 100% Backlog (31,695 hồ sơ AI + 73,421 hồ sơ Admin = 106,595/106,852 hồ sơ hoàn chỉnh)."
     },
     {
       "phase": "Giai đoạn 5: Tổng Rà Soát Sâu (Deep Audit) & Dọn Sạch Rác Toàn CRM — 0đ Token",
@@ -3963,7 +3974,7 @@
       "status": "in_progress",
       "badge": "Đang vận hành (Real-Time 100%)",
       "description": "Luồng Backlog chính thức hoàn tất 100% và chuyển sang chế độ Standby. Toàn bộ tài nguyên hệ thống tập trung 100% cho Luồng Real-Time: đón nhận CV mới từ Consultant & Website 24/7, tự động hóa bóc tách, đồng bộ CRM, gửi email xác nhận và cập nhật trực tiếp lên 3 Module Dashboard.",
-      "metrics": "Đã xử lý 1,478 hồ sơ Real-time (567 tạo mới • 904 cập nhật • 7 giữ/bỏ qua) | Tổng lũy kế AI: 33,173+ hồ sơ."
+      "metrics": "Đã xử lý 1,479 hồ sơ Real-time (568 tạo mới • 904 cập nhật • 7 giữ/bỏ qua) | Tổng lũy kế AI: 33,174+ hồ sơ."
     }
   ],
   "system": {
@@ -3974,7 +3985,7 @@
     "backlog_status": "HOÀN TẤT 100% (STANDBY)",
     "crm_online": true,
     "crm_error": "",
-    "last_heartbeat_seconds_ago": 23.0,
+    "last_heartbeat_seconds_ago": 5.4,
     "supervisor_running": true,
     "supervisor_healthy": true,
     "api_tier": "Google Gemini Paid 2 (Prepay Active)",
