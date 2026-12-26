@@ -1,21 +1,21 @@
 {
   "metadata": {
     "title": "HR1Vietnam CV & CRM Automation Executive Dashboard",
-    "last_updated": "2026-12-26 23:58:47",
-    "today_date": "2026-12-26",
+    "last_updated": "2026-12-27 00:00:23",
+    "today_date": "2026-12-27",
     "timezone": "Asia/Ho_Chi_Minh (VN Time)",
     "is_working_hours": false
   },
   "today": {
-    "date": "2026-12-26",
-    "date_display": "Hôm nay, 26/12/2026",
-    "total_processed": 2,
-    "realtime_count": 2,
+    "date": "2026-12-27",
+    "date_display": "Hôm nay, 27/12/2026",
+    "total_processed": 0,
+    "realtime_count": 0,
     "realtime_created": 0,
-    "realtime_updated": 2,
+    "realtime_updated": 0,
     "backlog_count": 0,
     "target_daily": 300,
-    "completion_rate_pct": 0.7,
+    "completion_rate_pct": 0.0,
     "current_mode": "OVERNIGHT_MODE",
     "mode_badge": "🌙 Cày Đêm Tự Động (Overnight Turbo Active)",
     "mode_desc": "Vận hành cày backlog xuyên đêm khi mở máy: Mẻ 20 CVs • Chu kỳ 30s",
@@ -26,100 +26,35 @@
         "key": "morning",
         "label": "Ca Sáng (08:30 - 11:59)",
         "count": 0,
-        "status": "completed",
-        "badge": "Đã hoàn tất"
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "lunch",
         "label": "Ca Trưa Turbo (12:00 - 13:00)",
         "count": 0,
-        "status": "completed",
-        "badge": "Đã kết thúc"
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "afternoon",
         "label": "Ca Chiều (13:00 - 17:30)",
-        "count": 1,
-        "status": "completed",
-        "badge": "Đã hoàn tất"
+        "count": 0,
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "overnight",
         "label": "Ca Đêm Tự Động (17:30 - 08:30)",
-        "count": 1,
+        "count": 0,
         "status": "in_progress",
         "badge": "Đang cày đêm"
       }
     ],
-    "hourly_chart": [
-      {
-        "hour": "08:00",
-        "count": 0
-      },
-      {
-        "hour": "09:00",
-        "count": 0
-      },
-      {
-        "hour": "10:00",
-        "count": 0
-      },
-      {
-        "hour": "11:00",
-        "count": 0
-      },
-      {
-        "hour": "12:00",
-        "count": 0
-      },
-      {
-        "hour": "13:00",
-        "count": 0
-      },
-      {
-        "hour": "14:00",
-        "count": 0
-      },
-      {
-        "hour": "15:00",
-        "count": 0
-      },
-      {
-        "hour": "16:00",
-        "count": 1
-      },
-      {
-        "hour": "17:00",
-        "count": 0
-      },
-      {
-        "hour": "18:00",
-        "count": 0
-      },
-      {
-        "hour": "19:00",
-        "count": 0
-      },
-      {
-        "hour": "20:00",
-        "count": 0
-      },
-      {
-        "hour": "21:00",
-        "count": 0
-      },
-      {
-        "hour": "22:00",
-        "count": 0
-      },
-      {
-        "hour": "23:00",
-        "count": 1
-      }
-    ],
+    "hourly_chart": [],
     "sources": {
-      "Consultants": 1,
-      "Website": 1,
+      "Consultants": 0,
+      "Website": 0,
       "CRM Backlog": 0
     }
   },
@@ -310,39 +245,16 @@
     "unique_consultants": 39
   },
   "realtime": {
-    "total_today": 2,
+    "total_today": 0,
     "created_today": 0,
-    "updated_today": 2,
+    "updated_today": 0,
     "pending_inbox": 0,
     "sources": {
-      "Consultants": 1,
-      "Website": 1,
+      "Consultants": 0,
+      "Website": 0,
       "Other": 0
     },
-    "candidates": [
-      {
-        "time": "23:22:43",
-        "timestamp": "2026-12-26T23:22:43.094153+07:00",
-        "candidate_name": "VISHAL S*** Y***",
-        "candidate_id": "108913",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Website (hr1vietnam.com)",
-        "file_name": "vishal-singh-yadav-hr1vietnam-application.pdf",
-        "status": "success"
-      },
-      {
-        "time": "16:07:26",
-        "timestamp": "2026-12-26T16:07:26.591007+07:00",
-        "candidate_name": "DO T*** T*** H***",
-        "candidate_id": "16668",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV gửi từ email: ha***@hr1vietnam.com",
-        "file_name": "HR1_Đỗ Thị Thanh Huyền_Văn Thư _Lotus Greentech - Copy.docx",
-        "status": "success"
-      }
-    ]
+    "candidates": []
   },
   "backlog": {
     "total": 31695,
