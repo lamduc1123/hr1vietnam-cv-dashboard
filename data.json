@@ -1,21 +1,21 @@
 {
   "metadata": {
     "title": "HR1Vietnam CV & CRM Automation Executive Dashboard",
-    "last_updated": "2026-12-27 23:59:12",
-    "today_date": "2026-12-27",
+    "last_updated": "2026-12-28 00:00:51",
+    "today_date": "2026-12-28",
     "timezone": "Asia/Ho_Chi_Minh (VN Time)",
     "is_working_hours": false
   },
   "today": {
-    "date": "2026-12-27",
-    "date_display": "Hôm nay, 27/12/2026",
-    "total_processed": 5,
-    "realtime_count": 5,
+    "date": "2026-12-28",
+    "date_display": "Hôm nay, 28/12/2026",
+    "total_processed": 0,
+    "realtime_count": 0,
     "realtime_created": 0,
-    "realtime_updated": 5,
+    "realtime_updated": 0,
     "backlog_count": 0,
     "target_daily": 300,
-    "completion_rate_pct": 1.7,
+    "completion_rate_pct": 0.0,
     "current_mode": "OVERNIGHT_MODE",
     "mode_badge": "🌙 Cày Đêm Tự Động (Overnight Turbo Active)",
     "mode_desc": "Vận hành cày backlog xuyên đêm khi mở máy: Mẻ 20 CVs • Chu kỳ 30s",
@@ -25,101 +25,36 @@
       {
         "key": "morning",
         "label": "Ca Sáng (08:30 - 11:59)",
-        "count": 1,
-        "status": "completed",
-        "badge": "Đã hoàn tất"
+        "count": 0,
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "lunch",
         "label": "Ca Trưa Turbo (12:00 - 13:00)",
         "count": 0,
-        "status": "completed",
-        "badge": "Đã kết thúc"
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "afternoon",
         "label": "Ca Chiều (13:00 - 17:30)",
-        "count": 2,
-        "status": "completed",
-        "badge": "Đã hoàn tất"
+        "count": 0,
+        "status": "upcoming",
+        "badge": "Sắp diễn ra"
       },
       {
         "key": "overnight",
         "label": "Ca Đêm Tự Động (17:30 - 08:30)",
-        "count": 2,
+        "count": 0,
         "status": "in_progress",
         "badge": "Đang cày đêm"
       }
     ],
-    "hourly_chart": [
-      {
-        "hour": "08:00",
-        "count": 0
-      },
-      {
-        "hour": "09:00",
-        "count": 0
-      },
-      {
-        "hour": "10:00",
-        "count": 0
-      },
-      {
-        "hour": "11:00",
-        "count": 1
-      },
-      {
-        "hour": "12:00",
-        "count": 0
-      },
-      {
-        "hour": "13:00",
-        "count": 0
-      },
-      {
-        "hour": "14:00",
-        "count": 0
-      },
-      {
-        "hour": "15:00",
-        "count": 2
-      },
-      {
-        "hour": "16:00",
-        "count": 0
-      },
-      {
-        "hour": "17:00",
-        "count": 0
-      },
-      {
-        "hour": "18:00",
-        "count": 0
-      },
-      {
-        "hour": "19:00",
-        "count": 0
-      },
-      {
-        "hour": "20:00",
-        "count": 1
-      },
-      {
-        "hour": "21:00",
-        "count": 0
-      },
-      {
-        "hour": "22:00",
-        "count": 0
-      },
-      {
-        "hour": "23:00",
-        "count": 0
-      }
-    ],
+    "hourly_chart": [],
     "sources": {
       "Consultants": 0,
-      "Website": 5,
+      "Website": 0,
       "CRM Backlog": 0
     }
   },
@@ -310,72 +245,16 @@
     "unique_consultants": 39
   },
   "realtime": {
-    "total_today": 5,
+    "total_today": 0,
     "created_today": 0,
-    "updated_today": 5,
+    "updated_today": 0,
     "pending_inbox": 0,
     "sources": {
       "Consultants": 0,
-      "Website": 5,
+      "Website": 0,
       "Other": 0
     },
-    "candidates": [
-      {
-        "time": "20:12:39",
-        "timestamp": "2026-12-27T20:12:39.198384+07:00",
-        "candidate_name": "LE T*** T*** L***",
-        "candidate_id": "108915",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Website (hr1vietnam.com)",
-        "file_name": "cv-le-thi-thanh-loan.pdf",
-        "status": "success"
-      },
-      {
-        "time": "15:31:59",
-        "timestamp": "2026-12-27T15:31:59.124683+07:00",
-        "candidate_name": "MAI T*** D***",
-        "candidate_id": "59122",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Website (hr1vietnam.com)",
-        "file_name": "cv1e.pdf",
-        "status": "success"
-      },
-      {
-        "time": "15:11:28",
-        "timestamp": "2026-12-27T15:11:28.302956+07:00",
-        "candidate_name": "NGUYEN D*** K***",
-        "candidate_id": "108914",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Website (hr1vietnam.com)",
-        "file_name": "nguyen-dinh-kha-it-helpesk-fresher.pdf",
-        "status": "success"
-      },
-      {
-        "time": "11:49:39",
-        "timestamp": "2026-12-27T11:49:39.903153+07:00",
-        "candidate_name": "MAI S*** N*** X***",
-        "candidate_id": "71862",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Website (hr1vietnam.com)",
-        "file_name": "141226-mai-son-ngoc-xuan-ecommerce-marketing-manager-cv-photo.pdf",
-        "status": "success"
-      },
-      {
-        "time": "07:38:50",
-        "timestamp": "2026-12-27T07:38:50.480997+07:00",
-        "candidate_name": "NGUYEN D*** H***",
-        "candidate_id": "84191",
-        "crm_url": "",
-        "action": "updated",
-        "source": "CV Apply Website (hr1vietnam.com)",
-        "file_name": "cv-m-r-huy.pdf",
-        "status": "success"
-      }
-    ]
+    "candidates": []
   },
   "backlog": {
     "total": 31695,
@@ -3961,7 +3840,7 @@
     "backlog_status": "HOÀN TẤT 100% (STANDBY)",
     "crm_online": true,
     "crm_error": "",
-    "last_heartbeat_seconds_ago": 4.1,
+    "last_heartbeat_seconds_ago": 3.8,
     "supervisor_running": true,
     "supervisor_healthy": true,
     "api_tier": "Google Gemini Paid 2 (Prepay Active)",
